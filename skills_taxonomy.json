@@ -1,0 +1,19 @@
+{
+  "programming_languages": {
+    "java": ["java", "j2ee", "jdk", "jre"],
+    "python": ["python", "python3", "py"],
+    "javascript": ["javascript", "js", "es6"],
+    "sql": ["sql", "mysql", "rdbms", "database"]
+  },
+  "frameworks": {
+    "spring": ["spring", "spring boot", "spring mvc", "hibernate", "jpa"],
+    "react": ["react", "reactjs", "react.js"],
+    "nodejs": ["node", "nodejs", "node.js"]
+  },
+  "tools": {
+    "git": ["git", "github", "gitlab"],
+    "docker": ["docker", "kubernetes", "k8s"],
+    "linux": ["linux", "linux commands", "ubuntu", "bash", "shell"],
+    "api": ["api", "rest", "restful", "json", "postman"]
+  }
+}
